@@ -913,6 +913,7 @@ BesTV-戏曲精选,http://118.113.157.64:4022/udp/239.93.0.144:5140
 亮剑,http://cfss.cc/cdn/hy/30080238.m3u8
 雪豹,http://cfss.cc/cdn/hy/29580970.m3u8
 央视网,#genre#
+哈尔滨霁虹桥,https://hlslive1-txy-21.live.cntv.cn/livechina/hkts09/index.m3u8
 iPanda-中国大熊猫保护研究中心,https://gcwbndks.v.kcdnvip.com/gcwbnd/ipanda1000_2/index.m3u8
 iPanda-中国大熊猫保护研究中心,https://gcwbndali.v.myalicdn.com/gcwbnd/ipanda1000_2hd.m3u8
 iPanda-大丰麋鹿国家级自然保护区,https://gcwbndtxy.liveplay.myqcloud.com/gcwbnd/xiongmao23_2_td.m3u8
